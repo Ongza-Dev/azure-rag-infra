@@ -1,0 +1,31 @@
+# Quick Push Commands
+
+## Step 1: Create GitHub Repository
+1. Go to: https://github.com/new
+2. Repository name: `azure-rag-infrastructure`
+3. Description: `Production-ready Terraform infrastructure for Azure RAG applications`
+4. Public repository
+5. DO NOT initialize with README
+6. Click "Create repository"
+
+## Step 2: Run These Commands
+
+```bash
+cd c:\azure-rag-infrastructure
+
+# Add GitHub remote
+git remote add origin https://github.com/Ongza-Dev/azure-rag-infrastructure.git
+
+# Rename branch to main
+git branch -M main
+
+# Push to GitHub
+git push -u origin main
+```
+
+## Step 3: Verify
+Visit: https://github.com/Ongza-Dev/azure-rag-infrastructure
+
+## Done! 🎉
+
+Your portfolio project is now live on GitHub!
